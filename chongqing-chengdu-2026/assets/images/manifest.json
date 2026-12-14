@@ -1,0 +1,86 @@
+[
+  {
+    "source": "https://pica.zhimg.com/v2-48efdec0f3776a94147e8c050aee3896_1440w.jpg?consumer=ZHI_MENG",
+    "local": "assets/images/hongyadong.jpg",
+    "status": "ok",
+    "bytes": 145361
+  },
+  {
+    "source": "https://ak-d.tripcdn.com/images/1mi1f224x8yxaagwnB18E.jpg?proc=source%2Ftrip",
+    "local": "assets/images/yangtze-cableway.jpg",
+    "status": "ok",
+    "bytes": 50789
+  },
+  {
+    "source": "https://www.pelago.com/img/products/CN-China/private-chongqing-day-tour-panda-e-ling-park-three-gorges-museum/49c0886b-2b00-4661-b261-65b3b6920d85_private-chongqing-day-tour-panda-e-ling-park-three-gorges-museum.jpg",
+    "local": "assets/images/chongqing-zoo.jpg",
+    "status": "ok",
+    "bytes": 94540
+  },
+  {
+    "source": "https://images.unsplash.com/photo-1676107983281-3ea532a7c5f7?w=1200&q=80",
+    "local": "assets/images/liziba.jpg",
+    "status": "ok",
+    "bytes": 319479
+  },
+  {
+    "source": "https://cdn.prod.rexby.com/image/58859176d71442f5bdf4af0d9ef41427",
+    "local": "assets/images/kuixinglou.jpg",
+    "status": "ok",
+    "bytes": 313355
+  },
+  {
+    "source": "https://ak-d.tripcdn.com/images/1mi19224x97fqd7ol3A85_W_640_0_R5_Q80.jpg?proc=source%2Ftrip",
+    "local": "assets/images/xiahaoli.jpg",
+    "status": "ok",
+    "bytes": 63942
+  },
+  {
+    "source": "https://www.zhangjiajietourguide.com/photos/ztg/longmenhao-old-street/img_188_d20250619172027.jpg",
+    "local": "assets/images/longmenhao.jpg",
+    "status": "ok",
+    "bytes": 313304
+  },
+  {
+    "source": "https://ak-d.tripcdn.com/images/1mi0l324x9886drh15D28_Q90.jpg?proc=source%2Ftrip",
+    "local": "assets/images/pipayuan.jpg",
+    "status": "ok",
+    "bytes": 300702
+  },
+  {
+    "source": "https://asset.readme.me/files/74220/67933b48b44ff898d5286d8e.jpg",
+    "local": "assets/images/huanglongjiuzhai-station.jpg",
+    "status": "ok",
+    "bytes": 265168
+  },
+  {
+    "source": "https://i0.wp.com/unusualplaces.org/wp-content/uploads/2018/01/FiveFlowerLake.jpg",
+    "local": "assets/images/jiuzhaigou-five-flower-lake.jpg",
+    "status": "ok",
+    "bytes": 379402
+  },
+  {
+    "source": "https://ak-d.tripcdn.com/images/1mi29224x8xljzxzr05E6.jpg?proc=source%2Ftrip",
+    "local": "assets/images/chengdu-photo-01.jpg",
+    "status": "ok",
+    "bytes": 30264
+  },
+  {
+    "source": "https://p2.itc.cn/a_auto%2Cc_cut%2Cx_14%2Cy_0%2Cw_1171%2Ch_781/images01/20200831/21c883e7900f4696ac16ee7f3421017f.jpeg",
+    "local": "assets/images/chengdu-photo-02.jpg",
+    "status": "ok",
+    "bytes": 205520
+  },
+  {
+    "source": "https://images.squarespace-cdn.com/content/v1/54500441e4b09c8eb3392c7a/1478749072084-GU20ZPLJKFVECCZISM09/image-asset.jpeg",
+    "local": "assets/images/chengdu-photo-03.jpg",
+    "status": "ok",
+    "bytes": 293610
+  },
+  {
+    "source": "https://w.litour.cn/img/chengdu/wenshu-temple/wenshu-temple-1.jpg",
+    "local": "assets/images/wenshu-monastery.jpg",
+    "status": "failed",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  }
+]
